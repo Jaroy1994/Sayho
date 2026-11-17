@@ -433,6 +433,9 @@ div{
 .minw240p{
 	min-width: 240px!important;
 }
+.minw320p{
+	min-width: 320px!important;
+}
 .minw420p{
 	min-width: 420px!important;
 }
@@ -445,6 +448,10 @@ div{
 }
 .w_min_200p{
 	min-width: 200px!important;
+}
+.w280p{
+	width: 280px;
+	min-width: 280px!important;
 }
 .w320p{
 	width: 320px;
