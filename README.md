@@ -14,6 +14,13 @@
 #### 教学视频地址
 https://www.bilibili.com/video/BV13XZqYLEC6/?spm_id_from=333.1387.homepage.video_card.click&vd_source=162028d3966917ebd37a149b5e8bdc8e
 
+#### update code 20261202
+
+#### 
+1 图表模块 》 中国地图 》 图表数据配置：
+#### 
+a.新增配置项【当前省份文案】： 当配置项【开启省份地图】为“是”时条件展示 文本输入框 文本类型 默认“当前省份：” 必填
+#### 
 
 #### update code 20261125
 
