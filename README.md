@@ -15,6 +15,15 @@
 https://www.bilibili.com/video/BV13XZqYLEC6/?spm_id_from=333.1387.homepage.video_card.click&vd_source=162028d3966917ebd37a149b5e8bdc8e
 
 
+#### update code 20261215
+
+#### 
+1 按钮 》 按钮功能类型：打开对话窗 》 对话窗模式：标准模式 或者 抽屉模式：
+#### 
+a.新增配置项【对话窗标题】： 文本输入框 文本类型 默认赋值按钮名称
+#### 
+
+
 #### update code 20261208
 
 #### 
